@@ -1,0 +1,77 @@
+/* Import de la police arcade rétro */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+/* Style général */
+body {
+    font-family: 'Press Start 2P', cursive, Arial, sans-serif;
+    background: linear-gradient(135deg, #1e0033, #4b0082); /* violet profond + bleu nuit */
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+}
+
+/* Titre */
+h1 {
+    margin-top: 20px;
+    font-size: 1.5em;
+    color: #ff77ff;
+    text-shadow: 0 0 5px #ff77ff, 0 0 10px #ff44ff;
+}
+
+/* Score */
+p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+#score {
+    font-weight: bold;
+    font-size: 20px;
+    color: #88ffff;
+    text-shadow: 0 0 5px #88ffff, 0 0 10px #55ffff;
+}
+
+/* Zone de jeu */
+#zoneJeu {
+    width: 400px;
+    height: 400px;
+    background: #3d0066; /* violet foncé */
+    border-radius: 25px;
+    margin: 30px auto;
+    position: relative;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3), 0 0 15px #8a2be2 inset;
+    border: 2px solid #8a2be2;
+    overflow: hidden;
+}
+
+/* Cible en diamant */
+#cible {
+    width: 35px;
+    height: 35px;
+    background: linear-gradient(45deg, #ff77ff, #ff44ff); /* violet néon */
+    border-radius: 10%;
+    transform: rotate(45deg); /* diamant */
+    position: absolute;
+    cursor: pointer;
+    box-shadow: 0 0 10px #ff77ff, 0 0 15px #ff44ff inset;
+    transition: transform 0.2s, filter 0.2s, box-shadow 0.2s;
+}
+
+/* Hover doux */
+#cible:hover {
+    transform: rotate(45deg) scale(1.2);
+    filter: brightness(1.2);
+    box-shadow: 0 0 15px #ff77ff, 0 0 25px #ff44ff inset;
+}
+
+/* Effet au clic */
+#cible:active {
+    transform: rotate(45deg) scale(0.9);
+    filter: brightness(1.3);
+}
+
+button {
+    background: #fcfaff;
+    cursor: pointer;
+}
